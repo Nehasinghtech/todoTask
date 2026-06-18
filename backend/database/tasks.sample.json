@@ -1,0 +1,12 @@
+[
+  {
+    "title": "Prepare project README",
+    "description": "Add setup steps for frontend, backend, and MongoDB.",
+    "status": "Completed"
+  },
+  {
+    "title": "Test task API",
+    "description": "Verify create, update, complete, delete, search, and filter flows.",
+    "status": "Pending"
+  }
+]
