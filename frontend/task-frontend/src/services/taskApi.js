@@ -1,6 +1,7 @@
 import axios from "axios";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000/api/tasks";
+const API_URL =
+  import.meta.env.VITE_API_URL || "https://todotask-rd7c.onrender.com/api/tasks";
 
 const getErrorMessage = (error) =>
   error.response?.data?.message || "Something went wrong. Please try again.";
